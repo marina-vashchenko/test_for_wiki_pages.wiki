@@ -17,3 +17,5 @@ Here you can find the permissions set for each role in the app:
 | **Skill Assessment**               |       |         |      |
 | Create Skills and Skill Groups |   +   |    -    |   -  |
 | Create Skill Assessment        |   +   |    -    |   -  |
+
+*** Where "+" means that the permission is granted and "-" — permission is denied for this specific user role.
