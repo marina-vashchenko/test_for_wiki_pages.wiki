@@ -1,4 +1,6 @@
-While every employee can view the teams and their details, only an Admin can manage the teams.
+A team is a group of employees with complementary skills that are combined to work toward a common goal. Organizations form teams to accomplish tasks that are too large or complex for an individual to complete. Each team member brings a specific type of skill and expertise. 
+
+It's time for you to learn how to create teams in ProductName.
 
 ### Prerequisites:
 
