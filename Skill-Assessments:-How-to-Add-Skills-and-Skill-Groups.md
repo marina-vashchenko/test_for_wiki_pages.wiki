@@ -15,3 +15,5 @@ If you’re an admin, we invite you to start configuring the skills.
 7. Once ready, select “Save.”
 
 Now you’re ready to create your first skill assessment!
+
+See also: [How to create a Skill assessment](https://github.com/marina-vashchenko/test_for_wiki_pages/wiki/Skill-Assessments:-How-to-Create-an-Assessment).
