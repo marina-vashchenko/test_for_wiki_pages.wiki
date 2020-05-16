@@ -1,11 +1,13 @@
+### Summary
+
 Nothing remains still in business. One day you have one more department or an employee resigned. Make sure to keep your Organization chart updated.
 
-### Prerequisites:
+### Prerequisites
 
 - [You're an Admin](https://github.com/marina-vashchenko/test_for_wiki_pages/wiki/Roles-&-Permissions).
 - [You created the Organization chart](https://github.com/marina-vashchenko/test_for_wiki_pages/wiki/Organization-Chart:-How-to-Create-Organization-Chart-(Admin-Mode)).
 
-### Steps to edit Organization chart:
+### Steps
 
 1. Go to the menu > Organization Chart.
 2. Select the “+ Create department” button in the top right corner or the “+” button on any department’s card.
@@ -14,5 +16,7 @@ Nothing remains still in business. One day you have one more department or an em
 5. Type in the department name.
 6. Add department lead and members with the help of the so-called drop-down menus. 
 7. Select the “Create” button.
+
+### Result
 
 That’s it! You’ve done a great job.
