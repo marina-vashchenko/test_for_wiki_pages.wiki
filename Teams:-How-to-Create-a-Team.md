@@ -1,6 +1,10 @@
 While every employee can view the teams and their details, only an Admin can manage the teams.
 
-You can create a team in the following way:
+### Prerequisites:
+
+- [You're an Admin](https://github.com/marina-vashchenko/test_for_wiki_pages/wiki/Roles-&-Permissions).
+
+### Steps to create a team:
 
 1. Go to the app menu > Teams.
 2.  Select the “Create” team button.
