@@ -3,7 +3,7 @@ Nothing remains still in business. One day you have one more department or an em
 ### Prerequisites:
 
 - [You're an Admin](https://github.com/marina-vashchenko/test_for_wiki_pages/wiki/Roles-&-Permissions).
-- [You created the Organization chart.](https://github.com/marina-vashchenko/test_for_wiki_pages/wiki/Organization-Chart:-How-to-Create-Organization-Chart-(Admin-Mode)).
+- [You created the Organization chart](https://github.com/marina-vashchenko/test_for_wiki_pages/wiki/Organization-Chart:-How-to-Create-Organization-Chart-(Admin-Mode)).
 
 ### Steps to edit Organization chart:
 
