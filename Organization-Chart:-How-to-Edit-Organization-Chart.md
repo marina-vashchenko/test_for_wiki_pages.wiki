@@ -19,4 +19,4 @@ Nothing remains still in business. One day you have one more department or an em
 
 ### Result
 
-That’s it! You’ve done a great job.
+That’s it! You’ve edited the Organization chart according to the changes in your organization.
