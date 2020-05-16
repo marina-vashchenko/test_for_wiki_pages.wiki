@@ -1,10 +1,6 @@
-ProductName provides three user roles:
+### Summary
 
-- Administrator
-- Manager
-- User
-
-Here you can find the permissions set for each role in the app:
+In Table 1 you can find the permissions set for each role that is available in the app:
 
 |                                | **Admin** | **Manager** | **User** |
 |--------------------------------|-------|---------|------|
@@ -17,5 +13,7 @@ Here you can find the permissions set for each role in the app:
 | **Skill Assessment**               |       |         |      |
 | Create Skills and Skill Groups |   +   |    -    |   -  |
 | Create Skill Assessment        |   +   |    -    |   -  |
+
+_Table 1. Roles & Permissions in ProductName._
 
 *** Where "+" means that the permission is granted and "-" — permission is denied for this specific user role.
