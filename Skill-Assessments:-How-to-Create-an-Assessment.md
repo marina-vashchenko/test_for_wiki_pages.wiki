@@ -1,11 +1,13 @@
+### Summary
+
 In this guide, we'll learn how to organize skill assessments of employees.
 
-### Prerequisites:
+### Prerequisites
 
 - [You're an Admin](https://github.com/marina-vashchenko/test_for_wiki_pages/wiki/Roles-&-Permissions).
 - [You added skills and skill groups](https://github.com/marina-vashchenko/test_for_wiki_pages/wiki/Skill-Assessments:-How-to-Add-Skills-and-Skill-Groups).
 
-### Steps to create a Skill assessment:
+### Steps
 
 1. Go to the menu on the left top corner > Skill Assessments > Assessments.
 2. Select the “+” button on the top.
@@ -17,4 +19,10 @@ In this guide, we'll learn how to organize skill assessments of employees.
 8. With the “Skill Groups” drop-down menu, select the skill groups to be assessed within this assessment cycle.
 9. Select the “Finish” button.
 
-Congrats! Once the assessment start date comes, the reviewees and reviewers will receive invitations to start.
+### Result
+
+Congrats! You've created a Skill assessment.
+
+### What's next
+
+Once the assessment start date comes, the reviewees and reviewers will receive invitations to start.
