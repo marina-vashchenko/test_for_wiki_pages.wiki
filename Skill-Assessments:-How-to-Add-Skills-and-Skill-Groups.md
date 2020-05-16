@@ -1,4 +1,10 @@
-If you’re an admin, we invite you to start configuring the skills. Here are the steps:
+If you’re an admin, we invite you to start configuring the skills. 
+
+### Prerequisites:
+
+- [You're an Admin](https://github.com/marina-vashchenko/test_for_wiki_pages/wiki/Roles-&-Permissions).
+
+### Steps to add skills and skill groups:
 
 1. Select the menu on the left top corner > Skill Assessments > Skills List.
 2. Create skills by clicking the “+” button in the top left.
