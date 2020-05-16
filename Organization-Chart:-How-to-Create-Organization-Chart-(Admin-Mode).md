@@ -1,6 +1,10 @@
-The Organization chart gives an overall picture of the company’s hierarchy and personnel reporting relationships. In ProductName, only an Admin can create and edit the Organization chart.
+The Organization chart gives an overall picture of the company’s hierarchy and personnel reporting relationships. Let's create one with you!
 
-The Organization chart can be created in the following way:
+### Prerequisites:
+
+- [You're an Admin](https://github.com/marina-vashchenko/test_for_wiki_pages/wiki/Roles-&-Permissions).
+
+### Steps to create Organization chart:
 
 1. Go to the menu > Organization Chart. We’re about to begin.
 2. We’ve picked three templates of organizational charts for you—functional, divisional, and flat. Pick the one you need with the “Create *** Chart.”
