@@ -1,3 +1,11 @@
+Nothing remains still in business. One day you have one more department or an employee resigned. Make sure to keep your Organization chart updated.
+
+### Prerequisites:
+
+- You're an Admin.
+- You have the Organization chart created.
+
+### Steps to edit Organization chart:
 
 1. Go to the menu > Organization Chart.
 2. Select the “+ Create department” button in the top right corner or the “+” button on any department’s card.
