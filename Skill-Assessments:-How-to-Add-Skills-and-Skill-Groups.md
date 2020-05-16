@@ -1,6 +1,6 @@
 ### Summary
 
-If you’re an admin, we invite you to start configuring the skills. 
+We invite you to start configuring the skills and skill groups in ProductName. 
 
 ### Prerequisites
 
