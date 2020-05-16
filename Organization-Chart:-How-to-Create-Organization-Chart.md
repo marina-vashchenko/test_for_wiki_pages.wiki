@@ -1,10 +1,12 @@
+### Summary
+
 The Organization chart gives an overall picture of the company’s hierarchy and personnel reporting relationships. Let's create one with you!
 
-### Prerequisites:
+### Prerequisites
 
 - [You're an Admin](https://github.com/marina-vashchenko/test_for_wiki_pages/wiki/Roles-&-Permissions).
 
-### Steps to create Organization chart:
+### Steps
 
 1. Go to the menu > Organization Chart. We’re about to begin.
 2. We’ve picked three templates of organizational charts for you—functional, divisional, and flat. Pick the one you need with the “Create *** Chart.”
@@ -12,6 +14,10 @@ The Organization chart gives an overall picture of the company’s hierarchy and
 4. Select the department leads and members from the corresponding drop-down lists.
 5. Select the “Finish” button.
 
-That's it! Your organization's structure is visually represented in ProductName.
+### Result
 
-See also: [How to edit the Organization chart](https://github.com/marina-vashchenko/test_for_wiki_pages/wiki/Organization-Chart:-How-to-Edit-Organization-Chart).
+Your organization's structure is visually represented in ProductName.
+
+### See also
+
+[How to edit the Organization chart](https://github.com/marina-vashchenko/test_for_wiki_pages/wiki/Organization-Chart:-How-to-Edit-Organization-Chart).
