@@ -14,6 +14,6 @@ In Table 1 you can find the permissions set for each role that is available in t
 | Create Skills and Skill Groups |   +   |    -    |   -  |
 | Create Skill Assessment        |   +   |    -    |   -  |
 
-_Table 1. Roles & Permissions in ProductName._
+                      _Table 1. Roles & Permissions in ProductName._
 
 *** Where "+" means that the permission is granted and "-" — permission is denied for this specific user role.
