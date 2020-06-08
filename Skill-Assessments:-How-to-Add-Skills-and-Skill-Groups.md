@@ -20,6 +20,8 @@ We invite you to start configuring the skills and skill groups in ProductName.
 
 You have added skills and skill groups in the app and now are ready to create your first skill assessment!
 
+![Skills nad skill groups](https://github.com/marina-vashchenko/test_for_wiki_pages/blob/master/Skills-and-skills-groups.png)
+
 ### See also
 
 [How to create a Skill assessment](https://github.com/marina-vashchenko/test_for_wiki_pages/wiki/Skill-Assessments:-How-to-Create-an-Assessment)
