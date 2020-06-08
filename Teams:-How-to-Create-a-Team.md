@@ -20,6 +20,8 @@ It's time for you to learn how to create teams in ProductName.
 
 Voila, here’s a new team!
 
+![Team](https://github.com/marina-vashchenko/test_for_wiki_pages/blob/master/Team.png)
+
 ### See also
 
 [How to view teams](https://github.com/marina-vashchenko/test_for_wiki_pages/wiki/Teams:-How-to-View-Teams)
