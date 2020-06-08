@@ -1,6 +1,6 @@
 ### Summary
 
-Nothing remains still in business. One day you have one more department or an employee resigned. Make sure to keep your Organization chart updated.
+Nothing remains still in business. One day you have one more department or an employee resigned. Make sure to keep your Organization chart updated—refer to this guide to edit the organization chart in ProductName.
 
 ### Prerequisites
 
