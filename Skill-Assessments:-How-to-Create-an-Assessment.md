@@ -25,4 +25,4 @@ Congrats! You've created a Skill assessment.
 
 ### What's next
 
-Once the assessment start date comes, the reviewees and reviewers will receive invitations to start.
+Once the assessment start date comes, the application will send the reviewees and reviewers invitations to start.
