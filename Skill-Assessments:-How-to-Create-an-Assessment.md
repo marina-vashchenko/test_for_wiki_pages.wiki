@@ -4,7 +4,7 @@ In this guide, we'll learn how to organize skill assessments of employees.
 
 ### Prerequisites
 
-- [You're an Admin](https://github.com/marina-vashchenko/test_for_wiki_pages/wiki/Roles-&-Permissions).
+- [You have Admin permissions in the application](https://github.com/marina-vashchenko/test_for_wiki_pages/wiki/Roles-&-Permissions).
 - [You added skills and skill groups](https://github.com/marina-vashchenko/test_for_wiki_pages/wiki/Skill-Assessments:-How-to-Add-Skills-and-Skill-Groups).
 
 ### Steps
