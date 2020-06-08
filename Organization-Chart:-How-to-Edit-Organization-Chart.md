@@ -10,12 +10,12 @@ Nothing remains still in business. One day you have one more department or an em
 ### Steps
 
 1. Go to the menu > Organization Chart.
-2. Select the “+ Create department” button in the top right corner or the “+” button on any department’s card.
+2. Select the pencil button on a department’s card you want to edit.
 3. Choose department level—Parent or Child.
 4. For the child department, select the parent one.
-5. Type in the department name.
+5. Type in the updated department name.
 6. Add department lead and members with the help of the so-called drop-down menus. 
-7. Select the “Create” button.
+7. Select the “Save” button.
 
 ### Result
 
