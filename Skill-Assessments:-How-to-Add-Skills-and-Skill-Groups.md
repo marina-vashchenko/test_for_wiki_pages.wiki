@@ -4,7 +4,7 @@ We invite you to start configuring the skills and skill groups in ProductName.
 
 ### Prerequisites
 
-[You have Admin permissions in the app](https://github.com/marina-vashchenko/test_for_wiki_pages/wiki/Roles-&-Permissions).
+[You have Admin permissions in the application](https://github.com/marina-vashchenko/test_for_wiki_pages/wiki/Roles-&-Permissions).
 
 ### Steps
 
