@@ -4,7 +4,7 @@ The Organization chart gives an overall picture of the company’s hierarchy and
 
 ### Prerequisites
 
-- [You're an Admin](https://github.com/marina-vashchenko/test_for_wiki_pages/wiki/Roles-&-Permissions).
+[You're an Admin](https://github.com/marina-vashchenko/test_for_wiki_pages/wiki/Roles-&-Permissions).
 
 ### Steps
 
