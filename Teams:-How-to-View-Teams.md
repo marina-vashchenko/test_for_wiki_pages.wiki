@@ -4,7 +4,7 @@ A team is a group of employees with complementary skills that are combined to wo
 
 ### Prerequisites
 
-- [An Admin of your organization in ProductName has already created a team](https://github.com/marina-vashchenko/test_for_wiki_pages/wiki/Roles-&-Permissions).
+[An Admin of your organization in ProductName has already created a team](https://github.com/marina-vashchenko/test_for_wiki_pages/wiki/Roles-&-Permissions).
 
 ### Steps
 
