@@ -23,6 +23,8 @@ In this guide, we'll learn how to organize skill assessments of employees.
 
 Congrats! You've created a Skill assessment.
 
+![Skill assessment](https://github.com/marina-vashchenko/test_for_wiki_pages/blob/master/SA.png)
+
 ### What's next
 
 Once the assessment start date comes, the application will send the reviewees and reviewers invitations to start.
