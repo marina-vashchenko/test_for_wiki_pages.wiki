@@ -6,7 +6,7 @@ It's time for you to learn how to create teams in ProductName.
 
 ### Prerequisites
 
-- [You're an Admin](https://github.com/marina-vashchenko/test_for_wiki_pages/wiki/Roles-&-Permissions).
+[You're an Admin](https://github.com/marina-vashchenko/test_for_wiki_pages/wiki/Roles-&-Permissions).
 
 ### Steps
 
