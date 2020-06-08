@@ -20,3 +20,5 @@ Nothing remains still in business. One day you have one more department or an em
 ### Result
 
 That’s it! You’ve edited the Organization chart according to the changes in your organization.
+
+![Organization-chart](https://github.com/marina-vashchenko/test_for_wiki_pages/blob/master/Updated-departmnt.png)
