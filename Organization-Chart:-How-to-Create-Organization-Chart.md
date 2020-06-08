@@ -1,6 +1,10 @@
 ### Summary
 
-The Organization chart gives an overall picture of the company’s hierarchy and personnel reporting relationships. Let's create one with you!
+The Organization chart gives an overall picture of the company’s hierarchy and personnel reporting relationships. In ProductName, you can create an organization chart using one of three templates:
+
+- Functional.
+- Divisional.
+- Flat.
 
 ### Prerequisites
 
@@ -8,8 +12,8 @@ The Organization chart gives an overall picture of the company’s hierarchy and
 
 ### Steps
 
-1. Go to the menu > Organization Chart. We’re about to begin.
-2. We’ve picked three templates of organizational charts for you—functional, divisional, and flat. Pick the one you need with the “Create *** Chart.”
+1. Go to the menu > Organization Chart. 
+2. Pick an organization chart template—functional, divisional, or flat—and select the “Create *** Chart” button.
 3. Pick from the suggested departments or create new ones with the “Create Custom Department” button.
 4. Select the department leads and members from the corresponding drop-down lists.
 5. Select the “Finish” button.
