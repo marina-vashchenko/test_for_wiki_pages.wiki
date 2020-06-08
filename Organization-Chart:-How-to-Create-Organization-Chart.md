@@ -24,6 +24,8 @@ In this guide, you will learn how to present an organization chart of your compa
 
 Your organization's structure is visually represented in ProductName.
 
+![Organization-chart](https://github.com/marina-vashchenko/test_for_wiki_pages/blob/master/Organization-chart.png)
+
 ### See also
 
 [How to edit the Organization chart](https://github.com/marina-vashchenko/test_for_wiki_pages/wiki/Organization-Chart:-How-to-Edit-Organization-Chart)
